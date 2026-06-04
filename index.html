@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanté - Music Artist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">SHANTÉ</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#music">Music</a></li>
+                <li><a href="#shows">Tour</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#socials" class="nav-socials-link">Follow</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="https://cdn.kqed.org/wp-content/uploads/sites/2/2024/06/778D69FD-5D31-49C5-B3CA-2D3002459E00-800x1206.jpg?w=1200&h=600&fit=crop" alt="Shanté performing on stage">
+            </div>
+            <div class="slide fade">
+                <img src="https://images.genius.com/c57aa46a169385562a303fd68c4d795a.1000x1000x1.jpg?w=1200&h=600&fit=crop" alt="Shanté recording music">
+            </div>
+            <div class="slide fade">
+                <img src="https://images.genius.com/beeba4ec349848244ed7cdeda5a30e05.1000x1000x1.jpg?w=1200&h=600&fit=crop" alt="Shanté in studio">
+            </div>
+            
+            <a class="prev" onclick="changeSlide(-1)">❮</a>
+            <a class="next" onclick="changeSlide(1)">❯</a>
+            
+            <div class="dots-container">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">SHANTÉ</h1>
+                <p class="hero-subtitle">Contemporary R&B musician from Oakland, California</p>
+                <div class="hero-buttons">
+                    <a href="#music" class="btn btn-primary">Listen Now</a>
+                    <a href="#contact" class="btn btn-secondary">Book a Show</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section class="music" id="music">
+        <div class="section-container">
+            <h2 class="section-title">Latest Release</h2>
+            <p class="section-subtitle">Stream across all platforms</p>
+            
+            <div class="music-grid">
+                <div class="spotify-embeds">
+                    <div class="spotify-embed">
+                        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/6aYZI1URXF0UQo0NhXGw1O?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                    <div class="spotify-embed">
+                        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/71Z9IsCkGbbMmVMatELPXa?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                </div>
+                
+                <div class="streaming-links">
+                    <h3>Stream Everywhere</h3>
+                    <div class="platform-links">
+                        <a href="https://www.youtube.com/@shantemusic_" target="_blank" rel="noopener" class="platform-link youtube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                            YouTube
+                        </a>
+                        <a href="https://open.spotify.com/artist/01LFHYk6xpMMbpzH8Gzoju" target="_blank" rel="noopener" class="platform-link spotify">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.521 17.34c-.24.375-.745.556-1.159.376-3.15-1.955-7.111-2.696-11.556-1.659-.564.125-1.159-.125-1.35-.691-.191-.567.041-1.25.625-1.406 4.752-1.235 8.816-.491 12.277 1.566.458.291.709.91.709 1.452 0 .564-.391 1.077-.927 1.159zm1.424-4.459c-.287.391-.846.605-1.309.605-.452 0-.95-.21-1.28-.585-3.964-2.747-9.911-3.745-14.784-2.088-.721.32-1.432-.044-1.576-.75-.15-.621.135-1.327.721-1.44 5.852-1.934 12.529-.755 17.293 2.39.681.505 1.077 1.332 1.077 2.294 0 .41-.15.insured.875-.416z"/>
+                            </svg>
+                            Spotify
+                        </a>
+                        <a href="https://music.apple.com/us/artist/shant%C3%A9/1559780977" target="_blank" rel="noopener" class="platform-link apple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.05 13.5c-.91 0-1.82-.45-2.36-1.27.64-.83 1.27-1.91 1.27-3.23 0-2.18-1.36-4.09-3.41-4.09-1.27 0-2.27.64-2.73 1.55H8.4V3h-1.9v8.95c0 .5.45.95.95.95h.95v-.95c0-1.09.91-1.95 2-1.95s2 .86 2 1.95-.91 1.95-2 1.95c-1.09 0-2-.91-2-2h-1.9c0 2.09 1.64 3.95 3.9 3.95 2.27 0 4.18-1.64 4.18-3.95 0-2.27-1.91-4.09-4.18-4.09-1.27 0-2.36.64-2.82 1.55V8.4c.45-.91 1.45-1.55 2.73-1.55 2.05 0 3.41 1.91 3.41 4.09 0 1.32-.64 2.4-1.27 3.23.54.82 1.45 1.27 2.36 1.27z"/>
+                            </svg>
+                            Apple Music
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Dates Section -->
+    <section class="shows" id="shows">
+        <div class="section-container">
+            <h2 class="section-title">Upcoming Shows</h2>
+            <p class="section-subtitle">Tour Dates & Live Performances</p>
+            
+            <div class="shows-grid">
+                <div class="show-card">
+                    <div class="show-date">
+                        <span class="month">June</span>
+                        <span class="day">15</span>
+                    </div>
+                    <div class="show-details">
+                        <h3>Live at The Anthem</h3>
+                        <p class="venue">Washington, D.C.</p>
+                        <p class="time">8:00 PM</p>
+                        <a href="#contact" class="btn btn-small">Get Tickets</a>
+                    </div>
+                </div>
+
+                <div class="show-card">
+                    <div class="show-date">
+                        <span class="month">July</span>
+                        <span class="day">22</span>
+                    </div>
+                    <div class="show-details">
+                        <h3>Summerfest Music Festival</h3>
+                        <p class="venue">Milwaukee, Wisconsin</p>
+                        <p class="time">7:30 PM</p>
+                        <a href="#contact" class="btn btn-small">Get Tickets</a>
+                    </div>
+                </div>
+
+                <div class="show-card">
+                    <div class="show-date">
+                        <span class="month">August</span>
+                        <span class="day">18</span>
+                    </div>
+                    <div class="show-details">
+                        <h3>Acoustic Session at Bowery Ballroom</h3>
+                        <p class="venue">New York, NY</p>
+                        <p class="time">9:00 PM</p>
+                        <a href="#contact" class="btn btn-small">Get Tickets</a>
+                    </div>
+                </div>
+            </div>
+
+            <p class="tours-cta">More dates coming soon. <a href="#contact">Contact for booking inquiries.</a></p>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Booking, Press, & Inquiries</p>
+            
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required id="name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required id="email">
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="press">Press & Media</option>
+                                <option value="collaboration">Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="6" required id="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p class="form-message" id="formMessage"></p>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Contact Info</h3>
+                    <div class="info-item">
+                        <h4>Booking & Management</h4>
+                        <p>For tour dates, festivals, and event bookings</p>
+                        <a href="mailto:Moutonjordan80@gmail.com">Moutonjordan80@gmail.com</a>
+                    </div>
+                    <div class="info-item">
+                        <h4>General Inquiries</h4>
+                        <p>All other questions and feedback</p>
+                        <a href="mailto:shantemgmt@gmail.com">shantemgmt@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="socials" id="socials">
+        <div class="section-container">
+            <h2 class="section-title">Follow Shanté</h2>
+            <p class="section-subtitle">Stay connected for updates, behind-the-scenes, and more</p>
+            
+            <div class="social-links">
+                <a href="https://www.youtube.com/@shantemusic_" target="_blank" rel="noopener" class="social-btn youtube">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                    YouTube
+                </a>
+                <a href="https://www.instagram.com/shante_music/?hl=en" target="_blank" rel="noopener" class="social-btn instagram">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.057-1.645.069-4.849.069-3.203 0-3.584-.012-4.849-.069-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.322a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"/>
+                    </svg>
+                    Instagram
+                </a>
+                <a href="https://open.spotify.com/artist/01LFHYk6xpMMbpzH8Gzoju" target="_blank" rel="noopener" class="social-btn spotify">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.521 17.34c-.24.375-.745.556-1.159.376-3.15-1.955-7.111-2.696-11.556-1.659-.564.125-1.159-.125-1.35-.691-.191-.567.041-1.25.625-1.406 4.752-1.235 8.816-.491 12.277 1.566.458.291.709.91.709 1.452 0 .564-.391 1.077-.927 1.159zm1.424-4.459c-.287.391-.846.605-1.309.605-.452 0-.95-.21-1.28-.585-3.964-2.747-9.911-3.745-14.784-2.088-.721.32-1.432-.044-1.576-.75-.15-.621.135-1.327.721-1.44 5.852-1.934 12.529-.755 17.293 2.39.681.505 1.077 1.332 1.077 2.294 0 .41-.15.875-.416 1.05z"/>
+                    </svg>
+                    Spotify
+                </a>
+                <a href="https://music.apple.com/us/artist/shant%C3%A9/1559780977" target="_blank" rel="noopener" class="social-btn apple">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.05 13.5c-.91 0-1.82-.45-2.36-1.27.64-.83 1.27-1.91 1.27-3.23 0-2.18-1.36-4.09-3.41-4.09-1.27 0-2.27.64-2.73 1.55H8.4V3h-1.9v8.95c0 .5.45.95.95.95h.95v-.95c0-1.09.91-1.95 2-1.95s2 .86 2 1.95-.91 1.95-2 1.95c-1.09 0-2-.91-2-2h-1.9c0 2.09 1.64 3.95 3.9 3.95 2.27 0 4.18-1.64 4.18-3.95 0-2.27-1.91-4.09-4.18-4.09-1.27 0-2.36.64-2.82 1.55V8.4c.45-.91 1.45-1.55 2.73-1.55 2.05 0 3.41 1.91 3.41 4.09 0 1.32-.64 2.4-1.27 3.23.54.82 1.45 1.27 2.36 1.27z"/>
+                    </svg>
+                    Apple Music
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Shanté. All rights reserved. Demo</p>
+            <div class="footer-links">
+                <a href="#top">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
